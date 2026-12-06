@@ -1,1 +1,0 @@
-[CI/CD](https://github.com/TestCentricity/testcentricity_mobile/blob/main/.github/images/CI_CD_1.pdf)
